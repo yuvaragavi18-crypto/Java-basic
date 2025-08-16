@@ -1,0 +1,85 @@
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+public class AddNumbers {
+    public static void main(String[] args) {
+        int a = 10, b = 20;
+        System.out.println("Sum: " + (a + b));
+    }
+}
+public class EvenOdd {
+    public static void main(String[] args) {
+        int num = 7;
+        if (num % 2 == 0)
+            System.out.println(num + " is Even");
+        else
+            System.out.println(num + " is Odd");
+    }
+}
+public class Largest {
+    public static void main(String[] args) {
+        int a = 15, b = 25;
+        if (a > b)
+            System.out.println(a + " is larger");
+        else
+            System.out.println(b + " is larger");
+    }
+}
+public class Factorial {
+    public static void main(String[] args) {
+        int n = 5, fact = 1;
+        for (int i = 1; i <= n; i++)
+            fact *= i;
+        System.out.println("Factorial: " + fact);
+    }
+}
+public class Fibonacci {
+    public static void main(String[] args) {
+        int n1 = 0, n2 = 1, n3;
+        System.out.print(n1 + " " + n2);
+        for (int i = 2; i < 10; i++) {
+            n3 = n1 + n2;
+            System.out.print(" " + n3);
+            n1 = n2; n2 = n3;
+        }
+    }
+}
+public class Reverse {
+    public static void main(String[] args) {
+        int num = 1234, rev = 0;
+        while (num > 0) {
+            rev = rev * 10 + num % 10;
+            num /= 10;
+        }
+        System.out.println("Reversed: " + rev);
+    }
+}
+public class Palindrome {
+    public static void main(String[] args) {
+        int num = 121, temp = num, rev = 0;
+        while (temp > 0) {
+            rev = rev * 10 + temp % 10;
+            temp /= 10;
+        }
+        if (num == rev) System.out.println("Palindrome");
+        else System.out.println("Not Palindrome");
+    }
+}
+public class Table {
+    public static void main(String[] args) {
+        int num = 5;
+        for (int i = 1; i <= 10; i++)
+            System.out.println(num + " x " + i + " = " + (num * i));
+    }
+}
+public class Prime {
+    public static void main(String[] args) {
+        int num = 13, count = 0;
+        for (int i = 2; i < num; i++)
+            if (num % i == 0) count++;
+        if (count == 0) System.out.println("Prime");
+        else System.out.println("Not Prime");
+    }
+}
